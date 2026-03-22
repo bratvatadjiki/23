@@ -1,0 +1,9 @@
+[project]
+name = 'profdnk-worker'
+version = '0.1.0'
+requires-python = '>=3.11'
+dependencies = [
+  'sqlalchemy>=2.0.30',
+  'psycopg[binary]>=3.1.19',
+  'pydantic-settings>=2.3.0',
+]
